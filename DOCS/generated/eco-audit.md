@@ -1,6 +1,6 @@
 # Eco Audit
 
-> Generated 2026-11-15 by `scripts/eco/eco-audit.sh`
+> Generated 2026-11-22 by `scripts/eco/eco-audit.sh`
 > Aligned with [KDE Eco](https://eco.kde.org/) / [Blue Angel DE-UZ 215](https://www.blauer-engel.de/en/certification/criteria) criteria.
 
 ## Score: 🟡 13/20 (65%) — B — Good
@@ -11,8 +11,8 @@
 | ✅ foss license | 2/2 | FOSS license present (LICENSE) + REUSE/SPDX compliant (.reuse/dep5 + LICENSES/) |
 | ✅ no telemetry | 2/2 | No telemetry/tracking found |
 | ⚠️ no forced updates | 1/2 | Possible forced update patterns (7 hits — review manually) |
-| ⚠️ concurrency groups | 1/2 | Concurrency groups: 41/71 workflows (57%) |
-| ✅ graphql adoption | 2/2 | GraphQL adopted in 11 scripts (reduces API quota consumption) |
+| ⚠️ concurrency groups | 1/2 | Concurrency groups: 35/65 workflows (53%) |
+| ✅ graphql adoption | 2/2 | GraphQL adopted in 8 scripts (reduces API quota consumption) |
 | ✅ dep minimalism | 2/2 | Low dependency footprint: 0.2 installs/workflow avg |
 | ⚠️ carbon estimate | 1/2 | Carbon estimate available: ~27.13 kg CO2e/year (stub — KEcoLab needed for precision) |
 | ❌ keco lab | 0/2 | KEcoLab: not yet configured (stub — requires GitLab CI + physical hardware) |
@@ -75,12 +75,12 @@ infrastructure. The stub below is ready to activate when hosted on GitLab.
 
 | Metric | Value |
 |---|---|
-| Total workflows | 71 |
-| Workflows with concurrency groups | 41 (57%) |
-| Scripts using GraphQL | 11 |
+| Total workflows | 65 |
+| Workflows with concurrency groups | 35 (53%) |
+| Scripts using GraphQL | 8 |
 | apt-get install calls | 6 |
-| pip install calls | 4 |
-| npm/yarn/bun install calls | 5 |
+| pip install calls | 2 |
+| npm/yarn/bun install calls | 4 |
 
 ---
 
